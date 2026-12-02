@@ -1,0 +1,23 @@
+{
+    "prefix": "circle-flags",
+    "name": "Circle Flags",
+    "total": 445,
+    "version": "1.0.0",
+    "author": {
+        "name": "HatScripts",
+        "url": "https://github.com/HatScripts/circle-flags"
+    },
+    "license": {
+        "title": "MIT",
+        "spdx": "MIT",
+        "url": "https://github.com/HatScripts/circle-flags/blob/gh-pages/LICENSE"
+    },
+    "samples": [
+        "klingon",
+        "de"
+    ],
+    "height": 32,
+    "displayHeight": 16,
+    "category": "Flags",
+    "palette": true
+}
